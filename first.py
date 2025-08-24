@@ -3,3 +3,4 @@ lnamm = input("Enter your last name: ")
 print(f"Hello {namm+' '+lnamm}!")
 
 newname = "Akshay"
+print(f"Hello {newname}!")
