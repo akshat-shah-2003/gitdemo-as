@@ -1,2 +1,3 @@
 namm = input("Enter your name: ")
-print(f"Hello {namm}!")
+lnamm = input("Enter your last name: ")
+print(f"Hello {namm+' '+lnamm}!")
